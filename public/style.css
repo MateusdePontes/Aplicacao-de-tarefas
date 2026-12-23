@@ -1,0 +1,22 @@
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{font:16px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:42rem;margin:auto;padding:1rem}
+[hidden]{display:none!important}
+input,select,button{font:inherit;padding:.5rem;min-height:44px;min-width:0}
+input[type=checkbox]{width:28px;height:28px;min-height:0;flex:none}
+button{cursor:pointer}
+form{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-bottom:1rem}
+#nova [name=titulo],#salvar,#cancelar,#auth input{grid-column:1/-1}
+#nova [name=prazo]{grid-column:1/-1}
+#busca{width:100%}
+.filtros{display:flex;gap:.5rem;margin-top:.5rem}
+.filtros select{flex:1}
+ul{list-style:none;padding:0}
+li{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;border-left:6px solid #c8324a;padding:.5rem;margin:.4rem 0;background:rgb(128 128 128/.08)}
+li.p2{border-color:#b97800}li.p3{border-color:#27845f}
+li span{flex:1 1 12rem;overflow-wrap:anywhere}
+li.feita span{text-decoration:line-through;opacity:.6}
+li.atrasada{background:rgb(200 50 74/.18)}
+li.atrasada span{font-weight:700}
+@media(min-width:36rem){#nova{grid-template-columns:1fr 1fr 1fr}#nova [name=prazo]{grid-column:auto}}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Minhas tarefas</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>Minhas tarefas</h1>
+<p id="msg" role="status"></p>
+<form id="auth" hidden>
+<input name="email" type="email" placeholder="E-mail" aria-label="E-mail" autocomplete="email" required>
+<input name="senha" type="password" placeholder="Senha (mínimo 12 caracteres)" aria-label="Senha" autocomplete="current-password" minlength="12" maxlength="128" required>
+<button value="login">Entrar</button><button value="cadastro">Criar conta</button>
+</form>
+<section id="area" hidden>
+<form id="nova">
+<input name="titulo" placeholder="O que precisa ser feito?" aria-label="Tarefa" maxlength="200" required>
+<select name="prio" aria-label="Prioridade"><option value="1">Alta</option><option value="2" selected>Média</option><option value="3">Baixa</option></select>
+<input name="lista" list="listas" placeholder="Lista" aria-label="Lista" maxlength="40">
+<input name="prazo" type="date" aria-label="Prazo">
+<button id="salvar">Adicionar tarefa</button>
+<button id="cancelar" type="button" hidden>Cancelar edição</button>
+</form>
+<input id="busca" type="search" placeholder="Buscar por tarefa ou lista" aria-label="Buscar">
+<div class="filtros">
+<select id="situacao" aria-label="Situação"><option value="pendentes">Pendentes</option><option value="concluidas">Concluídas</option><option value="todas">Todas</option></select>
+<select id="filtroLista" aria-label="Filtrar por lista"></select>
+</div>
+<datalist id="listas"></datalist>
+<ul id="itens"></ul>
+<p id="vazio"></p>
+<button id="sair">Sair</button>
+</section>
+</main><script src="app.js"></script></body></html>
